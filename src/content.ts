@@ -17,6 +17,7 @@ export const posts: { title: string; date: string; summary: string; href: string
 
 export const contributions = [
   { title: 'toned-styles/toned', href: 'https://toned.style/' },
+  { title: 'motus-kit/case', href: 'https://motus-kit.github.io/case/' },
 ]
 
 export const stack = [
